@@ -1,0 +1,13 @@
+flask==3.0.3
+flask-cors==4.0.1
+opencv-python==4.10.0.84
+numpy==1.26.4
+Pillow==10.4.0
+librosa==0.10.2
+scipy==1.13.1
+
+# ─── Optional: Neural model support ───────────────────────────────────────────
+# Uncomment to enable EfficientNet-based neural detection:
+# torch==2.3.1
+# torchvision==0.18.1
+# torchaudio==2.3.1
